@@ -1,0 +1,3147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Powster 近视运动眼镜 20 条参考视频研究</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+    :root {
+      --bg:#F6F4EE;
+      --ink:#102134;
+      --muted:#5b6b81;
+      --line:#d9e2eb;
+      --brand:#1A6B5B;
+      --brand2:#F08B2D;
+      --card:#fff;
+      --shadow:0 18px 40px rgba(13,34,66,.08);
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; color:var(--ink);
+      background:
+        radial-gradient(52rem 28rem at 100% -6%, color-mix(in srgb, var(--brand) 18%, transparent), transparent 60%),
+        radial-gradient(40rem 20rem at -6% 4%, color-mix(in srgb, var(--brand2) 22%, transparent), transparent 60%),
+        linear-gradient(180deg, #fcfefb 0%, var(--bg) 100%);
+      font-family:"Noto Sans SC", system-ui, sans-serif;
+    }
+    .wrap { max-width:1440px; margin:0 auto; padding:24px 18px 56px; }
+    .hero {
+      padding:28px; border:1px solid var(--line); border-radius:28px;
+      background:linear-gradient(135deg, #fff 0%, color-mix(in srgb, var(--brand) 10%, #fff) 60%, color-mix(in srgb, var(--brand2) 14%, #fff) 100%);
+      box-shadow:var(--shadow);
+    }
+    .eyebrow {
+      display:inline-flex; padding:7px 12px; border-radius:999px;
+      background:color-mix(in srgb, var(--brand) 12%, white);
+      color:color-mix(in srgb, var(--brand) 82%, black);
+      font-size:.78rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase;
+    }
+    h1 {
+      margin:14px 0 0; font-size:clamp(1.8rem, 3.2vw, 3rem); line-height:1.08; letter-spacing:-.03em;
+      font-family:"Space Grotesk","Noto Sans SC",sans-serif;
+    }
+    .sub { margin:12px 0 0; color:var(--muted); font-size:1.02rem; line-height:1.6; }
+    .hero-grid { display:grid; grid-template-columns:1.3fr .9fr; gap:16px; margin-top:22px; }
+    .panel {
+      padding:18px; border:1px solid var(--line); border-radius:22px; background:rgba(255,255,255,.88); box-shadow:var(--shadow);
+    }
+    .panel h2 { margin:0 0 10px; font-size:1rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .metric-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+    .metric { padding:14px; border:1px solid var(--line); border-radius:16px; background:#fff; }
+    .metric strong { display:block; font-size:1.25rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .metric span { color:var(--muted); font-size:.82rem; }
+    .btn {
+      text-decoration:none; border-radius:12px; padding:10px 14px; font-weight:700; font-size:.92rem;
+      background:var(--brand); color:#fff; border:1px solid color-mix(in srgb, var(--brand) 65%, black);
+    }
+    .btn.alt { background:#fff; color:#16385f; border-color:#c0d0e2; }
+    .app-grid { display:grid; grid-template-columns:420px 1fr; gap:18px; margin-top:18px; align-items:start; }
+    .sidebar, .main { min-width:0; }
+    .filters {
+      display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;
+    }
+    .filter-chip {
+      border:1px solid var(--line); background:#fff; color:#29415d; padding:7px 10px; border-radius:999px; font-size:.8rem; font-weight:700; cursor:pointer;
+    }
+    .filter-chip.is-active { background:color-mix(in srgb, var(--brand) 12%, white); border-color:color-mix(in srgb, var(--brand) 30%, var(--line)); }
+    .video-list { display:grid; gap:12px; margin-top:14px; }
+    .video-card {
+      width:100%; text-align:left; cursor:pointer; display:grid; grid-template-columns:126px 1fr; gap:14px;
+      padding:14px; border-radius:22px; border:1px solid var(--line); background:#fff; box-shadow:var(--shadow);
+      transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .video-card:hover, .video-card.is-active { transform:translateY(-1px); border-color:color-mix(in srgb, var(--brand) 36%, var(--line)); box-shadow:0 18px 36px rgba(13,34,66,.11); }
+    .video-thumb {
+      min-height:170px; border-radius:18px; background-size:cover; background-position:center; background-color:#0f1822;
+    }
+    .video-top { display:flex; gap:10px; align-items:center; }
+    .video-index {
+      width:34px; height:34px; display:grid; place-items:center; border-radius:12px;
+      background:color-mix(in srgb, var(--brand) 12%, white); color:color-mix(in srgb, var(--brand) 84%, black); font-weight:800;
+    }
+    .video-top strong { display:block; font-size:1rem; }
+    .video-top small { color:var(--muted); }
+    .video-summary { margin:10px 0 0; color:#30465f; line-height:1.58; font-size:.92rem; }
+    .video-meta, .media-meta {
+      display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;
+    }
+    .video-meta span, .media-meta span {
+      padding:6px 10px; border-radius:999px; border:1px solid var(--line); background:#f6f9fc; color:#476079; font-size:.78rem; font-weight:600;
+    }
+    .detail-workspace {
+      display:none; padding:18px; border-radius:24px; border:1px solid var(--line); background:#fff; box-shadow:var(--shadow); position:sticky; top:18px;
+    }
+    .detail-workspace.is-active { display:block; }
+    .workspace-head { display:flex; justify-content:space-between; gap:16px; margin-bottom:14px; }
+    .workspace-kicker { color:var(--muted); font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; }
+    .workspace-head h3 { margin:6px 0; font-size:1.5rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .workspace-head p { margin:0; color:#31485f; line-height:1.58; }
+    .workspace-badges { display:flex; gap:8px; flex-wrap:wrap; }
+    .badge {
+      display:inline-flex; padding:7px 10px; border-radius:999px; border:1px solid #c7d7ea; background:#f8fbff; color:#26415f; font-size:.78rem; font-weight:700;
+    }
+    .badge.alt { background:color-mix(in srgb, var(--brand2) 20%, white); }
+    .workspace-grid { display:grid; grid-template-columns:340px 1fr; gap:16px; }
+    .video-shell { border-radius:18px; overflow:hidden; background:#0d1620; }
+    video { display:block; width:100%; aspect-ratio:9/16; background:#0d1620; }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .actions a {
+      text-decoration:none; border-radius:11px; border:1px solid #bfd0e5; padding:8px 11px; background:#f9fcff; color:#16385f; font-size:.82rem; font-weight:700;
+    }
+    .actions a:last-child { background:color-mix(in srgb, var(--brand2) 18%, white); }
+    .tab-bar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+    .tab {
+      border:1px solid var(--line); background:#f6f9fc; color:#27405c; padding:9px 12px; border-radius:12px; font-weight:700; cursor:pointer;
+    }
+    .tab.is-active { background:color-mix(in srgb, var(--brand) 12%, white); border-color:color-mix(in srgb, var(--brand) 30%, var(--line)); color:color-mix(in srgb, var(--brand) 84%, black); }
+    .tab-panel { display:none; }
+    .tab-panel.is-active { display:block; }
+    .spotlight {
+      padding:16px; border-radius:18px; border:1px solid color-mix(in srgb, var(--brand) 22%, var(--line)); background:linear-gradient(180deg, color-mix(in srgb, var(--brand) 10%, white) 0%, white 100%);
+    }
+    .spotlight-label { display:inline-block; font-size:.76rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:color-mix(in srgb, var(--brand) 84%, black); }
+    .spotlight p { margin:8px 0 0; line-height:1.65; }
+    .detail-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; margin-top:12px; }
+    .detail-card { padding:14px; border-radius:16px; border:1px solid var(--line); background:#fff; }
+    .detail-card h4 { margin:0 0 8px; font-size:.94rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .detail-card p, .detail-card ul { margin:0; line-height:1.6; color:#2d4258; font-size:.88rem; }
+    .detail-wide { margin-top:12px; }
+    .mini-list { padding-left:18px; }
+    .empty { color:var(--muted); }
+    .action-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+    .action-card { padding:14px; border-radius:16px; border:1px solid var(--line); background:#fbfdff; }
+    .action-label { display:block; font-size:.74rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:#4f647c; }
+    .action-card p { margin:8px 0 0; line-height:1.58; font-size:.9rem; white-space:pre-line; }
+    .brief-block { display:grid; gap:10px; margin-top:8px; }
+    .brief-section { padding:10px 12px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+    .brief-section h5 { margin:0 0 6px; font-size:.82rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .brief-section p, .brief-section ul { margin:0; color:#2d4258; line-height:1.55; font-size:.88rem; }
+    .steal { background:#fff8ef; border-color:#f0dcc0; }
+    .avoid { background:#fff4f4; border-color:#efd1d1; }
+    .recipe { background:#f3f8ff; border-color:#d8e5f8; }
+    .test { background:#f2fbf7; border-color:#d0e7da; }
+    .keyframe-strip { margin-top:10px; overflow:auto; border:1px solid var(--line); border-radius:14px; background:#fff; }
+    .keyframe-strip img { display:block; width:100%; min-width:720px; height:auto; }
+    .table-wrap { overflow:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.82rem; }
+    th, td { text-align:left; vertical-align:top; padding:8px 7px; border-top:1px solid #dde6f1; }
+    th { color:#50657e; font-size:.73rem; text-transform:uppercase; letter-spacing:.04em; }
+    @media (max-width: 1180px) {
+      .app-grid { grid-template-columns:1fr; }
+      .detail-workspace { position:static; }
+    }
+    @media (max-width: 860px) {
+      .hero-grid, .metric-grid, .workspace-grid, .detail-grid, .action-grid { grid-template-columns:1fr; }
+      .video-card { grid-template-columns:1fr; }
+      video { aspect-ratio:16/9; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">Meta Ad Library Video Research</span>
+      <h1>Powster 近视运动眼镜 20 条参考视频研究</h1>
+      <p class="sub">从可对外展示的角度整理：先看值得学的打法，再看每条素材为什么能打、怎么复刻。</p>
+      <div class="hero-grid">
+        <section class="panel">
+          <h2>执行摘要</h2>
+          <div class="metric-grid">
+            <div class="metric"><strong>20</strong><span>精选样本</span></div>
+            <div class="metric"><strong>100%</strong><span>均为 active 视频</span></div>
+            <div class="metric"><strong>2026-03-25</strong><span>分析日期</span></div>
+          </div>
+        </section>
+        <section class="panel">
+          <h2>建议优先动作</h2>
+          <ul><li><strong>Tons / creator-style cycling content</strong>：做一条“近视骑行玩家的一天”版生活方式视频，测试品牌感素材是否能带动高意向受众停留。</li><li><strong>Kapvoe Sport</strong>：把它当 retargeting 补充素材，测试“颜值款展示”是否能提升点击。</li><li><strong>SAINT Eyewear</strong>：测试“为什么不是所有戴眼镜的人都戴这个”对比“你还在普通眼镜和太阳镜之间来回换吗”。</li><li><strong>WMP Eyewear</strong>：测试“wraparound 不等于丑”对比“终于有真正好看的性能运动镜”。</li></ul>
+        </section>
+      </div>
+    </section>
+
+    <div class="app-grid">
+      <aside class="sidebar">
+        <section class="panel">
+          <h2>跨视频共性</h2>
+          <ul><li>能存活的素材，几乎都在前 3 秒先回答一个冲突：近视用户为什么还在忍受普通眼镜、隐形、或丑运动镜。</li><li>对这类产品最有效的不是纯参数，而是“看起来像正常高颜值太阳镜，但真正能运动”的身份反差。</li><li>高转化参考常把解释拆成三步：旧方案麻烦 -&gt; 佩戴机制/视野/包裹 -&gt; 真实场景或真人反馈。</li><li>无声环境依然重要，所以字幕、上脸动作、through-the-lens 视角和 contact sheet 可读性都在承担转化任务。</li><li>Powster 第一轮最该测试的是“近视痛点直击型”与“高颜值性能解释型”两条主线，而不是单纯 lifestyle montage。</li></ul>
+        </section>
+        <section class="panel" style="margin-top:18px;">
+          <h2>20 条参考视频</h2>
+          <p class="sub" style="margin-top:6px;">先在这里选“值得研究的样本”，再到右侧看为什么能打、怎么拍、怎么复刻。</p>
+          <div class="filters">
+            <button class="filter-chip is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-chip" type="button" data-filter="高优先级">高优先级</button>
+            <button class="filter-chip" type="button" data-filter="适合冷启动拉停滑">冷启动</button>
+            <button class="filter-chip" type="button" data-filter="适合 warm traffic 降疑虑">降疑虑</button>
+          </div>
+          <div class="video-list">
+            
+            <button class="video-card is-active" type="button"
+              data-target="sample-1206309257991960"
+              data-priority="中优先级"
+              data-hook="生活方式种草"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1206309257991960/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">01</span>
+                  <div>
+                    <strong>Tons / creator-style cycling content</strong>
+                    <small>生活方式种草</small>
+                  </div>
+                </div>
+                <p class="video-summary">不是强销售片，更像 bike room tour 里的生活方式植入，适合参考“自然佩戴感”和骑行身份感。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>43.4s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1228471939166841"
+              data-priority="低优先级"
+              data-hook="纯视觉展示"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1228471939166841/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">02</span>
+                  <div>
+                    <strong>Kapvoe Sport</strong>
+                    <small>纯视觉展示</small>
+                  </div>
+                </div>
+                <p class="video-summary">无口播、快节奏产品展示，适合做视觉节奏参考，不适合直接承担教育任务。</p>
+                <div class="video-meta">
+                  <span>低优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>11.6s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1381235953394712"
+              data-priority="中高优先级"
+              data-hook="反问式 no-brainer 口播"
+              data-fit="适合冷启动拉停滑">
+              <div class="video-thumb" style="background-image:url('assets/1381235953394712/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">03</span>
+                  <div>
+                    <strong>SAINT Eyewear</strong>
+                    <small>反问式 no-brainer 口播</small>
+                  </div>
+                </div>
+                <p class="video-summary">17 秒把“为什么近视人不戴这种”压成一句反问，适合做 Powster 的短促停滑版本。</p>
+                <div class="video-meta">
+                  <span>中高优先级</span>
+                  <span>适合冷启动拉停滑</span>
+                  <span>16.9s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1248136170745787"
+              data-priority="中优先级"
+              data-hook="设计缺口拆解"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1248136170745787/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">04</span>
+                  <div>
+                    <strong>WMP Eyewear</strong>
+                    <small>设计缺口拆解</small>
+                  </div>
+                </div>
+                <p class="video-summary">不是直接卖近视，而是拆“好看”和“性能”两难，适合 Powster 借来做高颜值运动镜的价值解释。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>90.0s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1254713393359612"
+              data-priority="中优先级"
+              data-hook="街访式真实反应"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1254713393359612/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">05</span>
+                  <div>
+                    <strong>Fuse Lenses</strong>
+                    <small>街访式真实反应</small>
+                  </div>
+                </div>
+                <p class="video-summary">虽然卖的是 replacement lenses，但街访 + 现场体验的可信度很强，适合借“真人立刻说 sharp”的反应结构。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>17.4s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1390589986151759"
+              data-priority="中优先级"
+              data-hook="口播推荐"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1390589986151759/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">06</span>
+                  <div>
+                    <strong>SAINT Eyewear</strong>
+                    <small>口播推荐</small>
+                  </div>
+                </div>
+                <p class="video-summary">成熟用户口播，重点是“我离不开太阳镜，但又需要近视镜”，偏信任建立和日常使用感。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>67.9s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1496670831612078"
+              data-priority="中优先级"
+              data-hook="蓝领身份共鸣"
+              data-fit="适合冷启动拉停滑">
+              <div class="video-thumb" style="background-image:url('assets/1496670831612078/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">07</span>
+                  <div>
+                    <strong>Eyewear Insider</strong>
+                    <small>蓝领身份共鸣</small>
+                  </div>
+                </div>
+                <p class="video-summary">用 blue-collar / construction 身份标签切入，强调“我知道你遇到的就是这个问题”。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合冷启动拉停滑</span>
+                  <span>44.6s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1524928802132138"
+              data-priority="低优先级"
+              data-hook="纯视觉展示"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1524928802132138/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">08</span>
+                  <div>
+                    <strong>Kapvoe Sport</strong>
+                    <small>纯视觉展示</small>
+                  </div>
+                </div>
+                <p class="video-summary">和另一条 Kapvoe 类似，偏镜架/镜面动态展示，胜在外观，不胜在教育。</p>
+                <div class="video-meta">
+                  <span>低优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>11.6s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1555681865739878"
+              data-priority="高优先级"
+              data-hook="隐形眼镜痛点"
+              data-fit="适合冷启动拉停滑">
+              <div class="video-thumb" style="background-image:url('assets/1555681865739878/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">09</span>
+                  <div>
+                    <strong>SportRx</strong>
+                    <small>隐形眼镜痛点</small>
+                  </div>
+                </div>
+                <p class="video-summary">“戴隐形骑车太干”是强痛点，15 秒内完成问题到解决的闭环，非常适合冷启动。</p>
+                <div class="video-meta">
+                  <span>高优先级</span>
+                  <span>适合冷启动拉停滑</span>
+                  <span>15.1s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1634147197994712"
+              data-priority="中优先级"
+              data-hook="FAQ 教育"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1634147197994712/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">10</span>
+                  <div>
+                    <strong>Saolar</strong>
+                    <small>FAQ 教育</small>
+                  </div>
+                </div>
+                <p class="video-summary">用 FAQ 形式正面回答“能不能配近视”，非常适合处理评论区常见疑问。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>42.6s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1777983716409757"
+              data-priority="高优先级"
+              data-hook="功能全讲型"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1777983716409757/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">11</span>
+                  <div>
+                    <strong>Saolar</strong>
+                    <small>功能全讲型</small>
+                  </div>
+                </div>
+                <p class="video-summary">把 photochromic、运动场景、近视定制一次讲全，适合中后层把价值讲透。</p>
+                <div class="video-meta">
+                  <span>高优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>61.0s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-2525391594528706"
+              data-priority="中优先级"
+              data-hook="可换镜片卖点"
+              data-fit="适合 cold/warm 都可">
+              <div class="video-thumb" style="background-image:url('assets/2525391594528706/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">12</span>
+                  <div>
+                    <strong>Tifosi</strong>
+                    <small>可换镜片卖点</small>
+                  </div>
+                </div>
+                <p class="video-summary">与另一条 Tifosi 结构相同，证明“单卖点短片”可反复生产。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 cold/warm 都可</span>
+                  <span>22.5s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-2775018506223564"
+              data-priority="中优先级"
+              data-hook="不用二选一"
+              data-fit="适合冷启动拉停滑">
+              <div class="video-thumb" style="background-image:url('assets/2775018506223564/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">13</span>
+                  <div>
+                    <strong>Myliia Eyewear</strong>
+                    <small>不用二选一</small>
+                  </div>
+                </div>
+                <p class="video-summary">“不要再在 glasses 和 sunglasses 之间二选一”非常直白，适合大盘教育。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合冷启动拉停滑</span>
+                  <span>52.4s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-855515207124261"
+              data-priority="中优先级"
+              data-hook="送礼角度"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/855515207124261/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">14</span>
+                  <div>
+                    <strong>Saolar</strong>
+                    <small>送礼角度</small>
+                  </div>
+                </div>
+                <p class="video-summary">从 gift 切入降低销售感，同时自然带出轻量、耐用、光变、近视可配。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>71.4s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-870886878839521"
+              data-priority="高优先级"
+              data-hook="价格锚点反击"
+              data-fit="适合冷启动拉停滑">
+              <div class="video-thumb" style="background-image:url('assets/870886878839521/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">15</span>
+                  <div>
+                    <strong>SAINT Eyewear</strong>
+                    <small>价格锚点反击</small>
+                  </div>
+                </div>
+                <p class="video-summary">非常直接地反击“我不想花 300-400 美元做 prescription sunnies”，把价格阻力变成购买理由。</p>
+                <div class="video-meta">
+                  <span>高优先级</span>
+                  <span>适合冷启动拉停滑</span>
+                  <span>95.6s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-883239004328589"
+              data-priority="低优先级"
+              data-hook="音乐/态度 montage"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/883239004328589/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">16</span>
+                  <div>
+                    <strong>Rendezvous Sunglasses</strong>
+                    <small>音乐/态度 montage</small>
+                  </div>
+                </div>
+                <p class="video-summary">偏态度和氛围，不承担教育功能，更适合参考节奏与酷感。</p>
+                <div class="video-meta">
+                  <span>低优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>29.5s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-905714538598886"
+              data-priority="中优先级"
+              data-hook="专家顾问背书"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/905714538598886/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">17</span>
+                  <div>
+                    <strong>Saolar</strong>
+                    <small>专家顾问背书</small>
+                  </div>
+                </div>
+                <p class="video-summary">店员/顾问口吻强化专业度，把 photochromic 和安全性讲得更可信。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>27.8s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-933277682721744"
+              data-priority="中优先级"
+              data-hook="强 glare 痛点"
+              data-fit="适合冷启动拉停滑">
+              <div class="video-thumb" style="background-image:url('assets/933277682721744/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">18</span>
+                  <div>
+                    <strong>Myliia Eyewear</strong>
+                    <small>强 glare 痛点</small>
+                  </div>
+                </div>
+                <p class="video-summary">用雪地反光这种强烈场景，把“看不清/刺眼”放大到用户无法忽视。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合冷启动拉停滑</span>
+                  <span>37.8s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-983731640353381"
+              data-priority="高优先级"
+              data-hook="旧方案拆解对比"
+              data-fit="适合冷启动拉停滑">
+              <div class="video-thumb" style="background-image:url('assets/983731640353381/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">19</span>
+                  <div>
+                    <strong>SportRx</strong>
+                    <small>旧方案拆解对比</small>
+                  </div>
+                </div>
+                <p class="video-summary">这是最完整也最适合 Powster 的参考之一：先把“普通 prescription cycling sunglasses 为什么不好”拆解，再给出 sports-specific 新方案。</p>
+                <div class="video-meta">
+                  <span>高优先级</span>
+                  <span>适合冷启动拉停滑</span>
+                  <span>111.2s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1221450619550009"
+              data-priority="中优先级"
+              data-hook="无声文字卡 + 运动场景"
+              data-fit="适合 warm traffic 降疑虑">
+              <div class="video-thumb" style="background-image:url('assets/1221450619550009/poster.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">20</span>
+                  <div>
+                    <strong>E-Optician</strong>
+                    <small>无声文字卡 + 运动场景</small>
+                  </div>
+                </div>
+                <p class="video-summary">虽然无口播，但它把“高度数也能打球”的 niche 痛点做成极短强识别卡片，适合借来做 Powster 的细分人群版本。</p>
+                <div class="video-meta">
+                  <span>中优先级</span>
+                  <span>适合 warm traffic 降疑虑</span>
+                  <span>12.0s</span>
+                </div>
+              </div>
+            </button>
+            
+          </div>
+        </section>
+      </aside>
+
+      <section class="main">
+        
+            <section class="detail-workspace is-active" id="sample-1206309257991960">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Tons / creator-style cycling content</h3>
+                  <p>不是强销售片，更像 bike room tour 里的生活方式植入，适合参考“自然佩戴感”和骑行身份感。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1206309257991960/poster.jpg" src="assets/1206309257991960/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 43.4s</span>
+                    <span>存活 153 天</span>
+                    <span>Hook 生活方式种草</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1206309257991960" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1206309257991960/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>不是强销售片，更像 bike room tour 里的生活方式植入，适合参考“自然佩戴感”和骑行身份感。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>它几乎不卖货，而是在卖骑行身份认同。对 Powster 来说，可借的是“像真正骑行玩家会发的内容”，不是硬讲参数。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>先用骑行爱好者内容建立可信度，再把眼镜放进完整骑行生活方式里。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>房间/装备兴趣点 -&gt; 自然带出眼镜 -&gt; 骑行场景补足合理性。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>身份认同</li><li>原生内容感</li><li>低广告感露出</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>弱 offer，偏内容种草。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Tons / creator-style cycling content 发布的素材主要围绕“生活方式种草”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/1206309257991960/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-12s</td><td>Hook</td><td>I&#x27;ve gotten so many requests to give you guy...</td><td>I&#x27;ve gotten so many requests to give you guys a tour of my bike room, so without further a review, welcome to my trip. O</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>12s-19s</td><td>机制/卖点</td><td>The bike is installed on tons by X-wall moun...</td><td>The bike is installed on tons by X-wall mounts. Next to it, I have a pair of spare wheels. These are the NV foundation 6</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>19s-29s</td><td>机制/卖点</td><td>My everyday accessories are mounted on these...</td><td>My everyday accessories are mounted on these 2 tons vertical racks. I rock a variety of ABAPTICS sunglasses, two of whic</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>29s-40s</td><td>机制/卖点</td><td>The mono-tubes are super light and the Toura...</td><td>The mono-tubes are super light and the Toura XC, because life&#x27;s better in pink. I have a bunch of tools I use weekly, va</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>40s-43s</td><td>收口</td><td>That&#x27;s it, I hope you guys enjoyed this vide...</td><td>That&#x27;s it, I hope you guys enjoyed this video, catch guys soon!</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>用真实骑行人的房间、装备、车架、赛事元素做背景，让眼镜成为“骑行文化的一部分”。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要直接照搬这种弱转化结构去冷启动投放，容易看完觉得好看但没被说服下单。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>拍一条低广告感的骑行文化片，提升品牌质感与佩戴想象。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>真实骑行人第一视角开场</li><li>少讲参数，多讲为什么每天都会戴</li><li>用空间和装备体现圈层感</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>bike room / garage 开场</li><li>手持眼镜特写</li><li>上车/出门切骑行片段</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>真实骑行空间</li><li>车架与头盔等道具</li><li>日常出门 B-roll</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>少字幕</li><li>轻音乐</li><li>保留 vlog 感</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做一条“近视骑行玩家的一天”版生活方式视频，测试品牌感素材是否能带动高意向受众停留。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1228471939166841">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Kapvoe Sport</h3>
+                  <p>无口播、快节奏产品展示，适合做视觉节奏参考，不适合直接承担教育任务。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">低优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1228471939166841/poster.jpg" src="assets/1228471939166841/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 11.6s</span>
+                    <span>存活 83 天</span>
+                    <span>Hook 纯视觉展示</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1228471939166841" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1228471939166841/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>无口播、快节奏产品展示，适合做视觉节奏参考，不适合直接承担教育任务。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>No spoken audio from the local MP4 (or audio absent); teardown is visual-first from keyframes and on-screen moments.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>对成熟受众可快速展示外观和运动感，但对 Powster 这种需要解释“近视 + 运动 + 好看”的产品，信息量偏低。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>靠外观与动感镜头抓停留，而不是问题教育。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>产品外观快速亮相 -&gt; 运动场景切换 -&gt; 品牌收尾。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>颜值驱动</li><li>节奏感</li><li>视觉先行</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>几乎无 offer，偏展示。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Kapvoe Sport 发布的素材主要围绕“纯视觉展示”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/1228471939166841/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>视觉 Hook</td><td>镜片与上脸画面快速闪现</td><td>No spoken audio</td><td>无声情况下先靠画面和标题抓住停留。</td></tr><tr><td>3-6s</td><td>视觉说明</td><td>展示包裹镜面与运动姿态</td><td>No spoken audio</td><td>用画面或屏幕字解释产品定位与利益。</td></tr><tr><td>6-9s</td><td>视觉证明</td><td>通过侧脸/反光镜面强调造型感</td><td>No spoken audio</td><td>用持续同屏信息强化专业度或适用人群。</td></tr><tr><td>9-12s</td><td>视觉收口</td><td>收回产品完整造型，作为记忆点封板</td><td>No spoken audio</td><td>在短时长内重复品牌或主张，完成记忆。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>可借它的镜面反光、快切、动感转场。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要把它当主力冷启动脚本，用户不会自动理解你在解决什么问题。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做一条 6-12 秒的外观款式补充素材。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>无强口播</li><li>1 句屏幕文案即可</li><li>突出颜值和包裹</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>镜面特写</li><li>佩戴转头</li><li>骑行姿态</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>高光棚拍</li><li>户外逆光</li><li>镜面反射素材</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>更快节奏</li><li>鼓点卡点</li><li>字幕少</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>把它当 retargeting 补充素材，测试“颜值款展示”是否能提升点击。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1381235953394712">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>SAINT Eyewear</h3>
+                  <p>17 秒把“为什么近视人不戴这种”压成一句反问，适合做 Powster 的短促停滑版本。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中高优先级</span>
+                  <span class="badge alt">适合冷启动拉停滑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1381235953394712/poster.jpg" src="assets/1381235953394712/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 16.9s</span>
+                    <span>存活 136 天</span>
+                    <span>Hook 反问式 no-brainer 口播</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1381235953394712" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1381235953394712/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://saintbrand.shop/products/ladies-fit-overs" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>17 秒把“为什么近视人不戴这种”压成一句反问，适合做 Powster 的短促停滑版本。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>音轨一句话把核心冲突说透，关键帧连续给出不同脸型和颜色上脸结果，所以用户既听懂“为什么需要”，也马上看到“戴起来像不像正常太阳镜”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>0-3 秒直接抛出反问，随后立刻展示 fit-over 上脸，问题与答案同帧出现，停滑效率高。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>先用反问制造 FOMO，再用上脸演示解释机制，最后用轻、稳、颜色多收拢成“低门槛替代方案”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>反问式身份触发</li><li>上脸演示</li><li>轻量/不掉落的功能承诺</li><li>多颜色降低审美阻力</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>没有展开重优惠，而是把 sale 压在背景里，主体是“本来就该买”的低解释成本。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>contact sheet 里连续出现不同女性上脸、摘下、再套上 fit-over 的动作，画面证据非常集中在“戴上以后像不像普通太阳镜”。</p><div class="keyframe-strip"><img src="assets/1381235953394712/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>多张正脸/侧脸上脸镜头，强化适配性</li><li>车内自拍环境让素材更像自然 UGC</li><li>字幕重复同一句核心卖点，信息锚定很强</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-4s</td><td>Hook</td><td>反问为什么戴眼镜的人还不戴这种</td><td>Why isn&#x27;t everybody who wears glasses wearing these?</td><td>先用一句反问把近视人群直接框进来。</td></tr><tr><td>4-8s</td><td>机制/卖点</td><td>说明这是套在眼镜外的太阳镜</td><td>These are over glasses, they&#x27;re sunglasses.</td><td>迅速解释产品机制，避免用户误会成普通墨镜。</td></tr><tr><td>8-13s</td><td>展开</td><td>强调轻、空心、颜色多、上脸方便</td><td>They&#x27;re really light... they come in loads of colours, you slip them over your glasses.</td><td>把购买决策里最常见的佩戴和审美顾虑一次性扫掉。</td></tr><tr><td>13-17s</td><td>收口</td><td>强调卡位结构稳固，不会掉落</td><td>They&#x27;ve got like a little ledge, they don&#x27;t come off, they&#x27;re absolutely amazing.</td><td>最后把稳定性和惊喜感收住，形成行动冲动。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>连续多位女性在车内/通勤场景自拍口播，镜头一直围着“套上去”的动作和佩戴后的脸部效果转。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>这条吃的是前 3 秒的反问和连续上脸切换；如果前半没有近视共鸣，后半信息密度会略单薄。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>用一句口语化反问直接框住近视用户，再用 2-3 个上脸镜头快速证实。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要只拍一个人一个角度，否则会像普通种草而不是广泛适配。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做一条极短近视人群停滑素材，把产品定义成“看起来像正常墨镜的近视解决方案”。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>开头一句反问直接点名戴眼镜用户</li><li>第二拍展示产品套上去而不是手持空讲</li><li>必须带出轻、不掉、颜色选择三个利益点</li><li>最后用一句“why complicate it”式收口</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>镜头 1：近景脸部反问开场</li><li>镜头 2：侧面把 fit-over 套到日常眼镜上</li><li>镜头 3：不同颜色快速切换</li><li>镜头 4：车内/出门场景佩戴完成镜头</li><li>镜头 5：正脸微笑停留作为 CTA 封板</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>1 位主出镜 + 2 位补充脸型</li><li>3 个颜色版本镜框</li><li>车内或窗边自然光环境</li><li>一副清晰可见的普通近视镜</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>时长 15-20 秒</li><li>全程大字幕</li><li>前 5 秒至少两次镜头切换</li><li>保留上脸动作完整可见</li><li>结尾 2 秒留 CTA 安全区</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“为什么不是所有戴眼镜的人都戴这个”对比“你还在普通眼镜和太阳镜之间来回换吗”。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1248136170745787">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>WMP Eyewear</h3>
+                  <p>不是直接卖近视，而是拆“好看”和“性能”两难，适合 Powster 借来做高颜值运动镜的价值解释。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1248136170745787/poster.jpg" src="assets/1248136170745787/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 90.0s</span>
+                    <span>存活 58 天</span>
+                    <span>Hook 设计缺口拆解</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1248136170745787" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1248136170745787/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.wmpeyewear.com/products/wyndham-golf?variant=40905867755609" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>不是直接卖近视，而是拆“好看”和“性能”两难，适合 Powster 借来做高颜值运动镜的价值解释。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>音轨先把用户对运动镜的审美不满说出来，再用鼻托、双料注塑、球场视野这些可视化细节把“为什么它更高级”讲实，不是空喊 performance。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>0-3 秒先把市场分成 wraparound 和廉价黑框两类，观众立刻知道品牌要挑战旧标准。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>先否定旧选择，再讲材料/鼻托/配色/镜片，最后用 case 和球场视角补全高价感。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>品类批判</li><li>设计机制解释</li><li>高端材质感</li><li>实战视角证明</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>主卖点是 premium design meets performance，没有硬折扣，靠细节和配件证明值。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>contact sheet 先给出旧风格黑框，再切到主讲人、鼻托特写、镜片透视和收纳盒，完整呈现了“设计逻辑 -&gt; 细节证据 -&gt; 配件价值”的链路。</p><div class="keyframe-strip"><img src="assets/1248136170745787/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>第一排先做品类批判再讲产品</li><li>球场 lens-through 画面把镜片卖点可视化</li><li>结尾 case 特写在补高价合理性</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-18s</td><td>Hook</td><td>We wanted to redesign golf sunglasses becaus...</td><td>We wanted to redesign golf sunglasses because everything we saw out there fell into two buckets, wrap arounds, or cheap </td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>18s-39s</td><td>展开</td><td>and tier 90 styles, which had the opposite p...</td><td>and tier 90 styles, which had the opposite problem. They looked premium, but they slipped a lot. So we fixed it. We kept</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>39s-59s</td><td>展开</td><td>reflect light beautifully and feel elevated....</td><td>reflect light beautifully and feel elevated. We wanted the best of both worlds, aesthetics, and function. Most golf eyew</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>59s-1:21</td><td>机制/卖点</td><td>eyewear, but not your typical performance ge...</td><td>eyewear, but not your typical performance gear. Our acetate and tier 90 blend makes our frames lightweight, flexible, an</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>1:21-1:30</td><td>收口</td><td>and sharper definition. If you&#x27;re not sold y...</td><td>and sharper definition. If you&#x27;re not sold yet, every one of our parrots comes with a hard shell clip-on-performance cas</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>创始人口播穿插桌面产品近景、球场 POV 和配件特写，画面每 3-5 秒刷新一次 meaning。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>对高客单用户，前半的 category critique 很容易留住；对低意图冷流量，中段材料细节可能略长。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>先定义行业里常见但不想要的两类，再把自己的设计选择逐项对照出来。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要一上来就讲工艺名词，先让用户认同旧产品不好看或不好戴。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>把 Powster 的高颜值与包裹性能同时合理化，回答 200 美元为什么值。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>开头先指出传统运动镜的两类老问题</li><li>中段必须讲 2-3 个设计机制，不只是审美词</li><li>要出现真实运动场景或 POV 证明不是摆拍</li><li>结尾给出配件/保修/价值锚点</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>镜头 1：旧运动镜或普通墨镜对比陈列</li><li>镜头 2：出镜人正面阐述两难</li><li>镜头 3：鼻托/镜框材质超近景</li><li>镜头 4：球场或户外 POV through-the-lens</li><li>镜头 5：收纳盒/配件/细节封板</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>1 位口播主讲人</li><li>桌面拍摄空间</li><li>产品特写镜头</li><li>户外实拍或第一视角素材</li><li>配件与包装</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>时长 45-90 秒</li><li>字幕与口播同步</li><li>工艺词出现时搭配特写镜头</li><li>每段论点都要有对应画面</li><li>避免过密转场，保持 premium 节奏</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“wraparound 不等于丑”对比“终于有真正好看的性能运动镜”。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1254713393359612">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Fuse Lenses</h3>
+                  <p>虽然卖的是 replacement lenses，但街访 + 现场体验的可信度很强，适合借“真人立刻说 sharp”的反应结构。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1254713393359612/poster.jpg" src="assets/1254713393359612/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 17.4s</span>
+                    <span>存活 166 天</span>
+                    <span>Hook 街访式真实反应</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1254713393359612" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1254713393359612/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.fuselenses.com/" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>虽然卖的是 replacement lenses，但街访 + 现场体验的可信度很强，适合借“真人立刻说 sharp”的反应结构。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>音轨不是品牌自夸，而是先让人发问，再让品牌回答，最后用“those are sharp”这种即时反馈完成信任转移；关键帧中的机器切割和试戴反应把这份真实感坐实了。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>0-3 秒从“这是什么”切入，像偶遇街访，天然带真实感。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>先问后答，再用工厂/切割镜头证明不是空口介绍，最后落到体验者的即时反馈。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>陌生人街访</li><li>生产过程证明</li><li>即时口碑反馈</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>没有重 offer，主要卖可信度和“任何大牌都能配”的兼容性。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>contact sheet 前两拍是街访发问，中间转到镜片加工，再切回试戴和“sharp”反馈，说明这条不是纯口播，而是现场体验 + 制作背书的组合。</p><div class="keyframe-strip"><img src="assets/1254713393359612/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>工厂画面把专业度补上</li><li>试戴者表情和握手让结尾更像真实成交瞬间</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-10s</td><td>Hook</td><td>So, uh, what, what are they? They&#x27;re fused. ...</td><td>So, uh, what, what are they? They&#x27;re fused. Fused lenses. We&#x27;re out of Clearwater, Florida. We make replacement lenses f</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>10s-14s</td><td>展开</td><td>Yeah, and I&#x27;ve done that. Yeah, yeah. Oh, ye...</td><td>Yeah, and I&#x27;ve done that. Yeah, yeah. Oh, yeah. It&#x27;s like HD vision.</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>14s-16s</td><td>展开</td><td>It&#x27;s a sharp. Yeah, man. It&#x27;s your name? Bra...</td><td>It&#x27;s a sharp. Yeah, man. It&#x27;s your name? Brandon.</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>16s-17s</td><td>收口</td><td>Brandon, it&#x27;s really nice. Nice to meet you,...</td><td>Brandon, it&#x27;s really nice. Nice to meet you, man.</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>户外采访和工厂镜头交叉出现，信息量集中，17 秒内完成认知闭环。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>街访口吻能留住冷用户，但如果品牌关联度不强，后半需要更明确的产品场景承接。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>借陌生人即时反馈结构，把“看清楚了/戴住了/真的好看”做成一句现场反应。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要把品牌回答拍得太像脚本，否则街访真实感会塌。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>给 Powster 增加一条更像真实反馈的素材线，不只靠品牌口播。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>开头必须有自然发问</li><li>品牌回答控制在一句话内</li><li>中段插入制作/细节/佩戴动作</li><li>结尾保留真实第一反应</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>镜头 1：现场发问</li><li>镜头 2：品牌代表一句解释</li><li>镜头 3：工艺或产品细节快速切入</li><li>镜头 4：用户试戴</li><li>镜头 5：一句真实反馈 + 握手/收尾</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>现场收音设备</li><li>1 位品牌代表</li><li>1 位试戴者</li><li>产品细节素材</li><li>可以证明专业度的工作环境</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>时长 15-20 秒</li><li>保留停顿和自然语气</li><li>用大字幕强化关键词</li><li>中段插工艺镜头不要超过 2 秒/条</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“现场试戴第一反应”对比“品牌自己解释产品优势”。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1390589986151759">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>SAINT Eyewear</h3>
+                  <p>成熟用户口播，重点是“我离不开太阳镜，但又需要近视镜”，偏信任建立和日常使用感。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1390589986151759/poster.jpg" src="assets/1390589986151759/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 67.9s</span>
+                    <span>存活 30 天</span>
+                    <span>Hook 口播推荐</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1390589986151759" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1390589986151759/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>成熟用户口播，重点是“我离不开太阳镜，但又需要近视镜”，偏信任建立和日常使用感。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>真实年龄层用户出镜，会让“戴眼镜的人”感到这不是年轻潮牌的自嗨，而是实际可用的方案。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>靠真实口语和年龄相符的用户形象建立可信度。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>个人习惯 -&gt; 问题 -&gt; 产品 -&gt; 日常使用安心感。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>用户证言</li><li>生活化可信度</li><li>低夸张表达</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>弱 offer，重体验。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 SAINT Eyewear 发布的素材主要围绕“口播推荐”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/1390589986151759/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-12s</td><td>Hook</td><td>And as I mentioned before, I don&#x27;t go anywhe...</td><td>And as I mentioned before, I don&#x27;t go anywhere without my sun glasses. Hi girls, hubby and I just out for a drive today,</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>12s-20s</td><td>展开</td><td>But did you also know that they made them fo...</td><td>But did you also know that they made them for men as well? Well my hubby now has four pair, don&#x27;t you harm? I sure do, n</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>20s-33s</td><td>展开</td><td>So let&#x27;s have a little looking at the men&#x27;s ...</td><td>So let&#x27;s have a little looking at the men&#x27;s styles that he has. So he&#x27;s the black ones he had on. Now he&#x27;s got these lik</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>33s-48s</td><td>机制/卖点</td><td>They fit perfectly over your prescription gl...</td><td>They fit perfectly over your prescription glasses. These are a cool grey colour. Flick on, flick off without taking your</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>48s-1:08</td><td>收口</td><td>These are a sport style, they come in gold, ...</td><td>These are a sport style, they come in gold, blue and other colours. It&#x27;s really good. So there you go girls, so if you&#x27;v</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>给 Powster 做 35+ / 45+ 的真实用户版本，不要只拍年轻骑行帅哥。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要口播太长太散，Powster 仍需更强的运动差异化。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>补充一个更成熟客群的可信任证言片。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>真实生活语气</li><li>少行业词</li><li>强调终于不用选来选去</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>车内/户外日常场景</li><li>佩戴侧面</li><li>摘戴动作</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>中年用户演员</li><li>日常阳光场景</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>保留口误与停顿一点点</li><li>不要过度 polished</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做一条偏 35+ 用户的 UGC 版，测试年龄扩圈能力。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1496670831612078">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Eyewear Insider</h3>
+                  <p>用 blue-collar / construction 身份标签切入，强调“我知道你遇到的就是这个问题”。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合冷启动拉停滑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1496670831612078/poster.jpg" src="assets/1496670831612078/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 44.6s</span>
+                    <span>存活 125 天</span>
+                    <span>Hook 蓝领身份共鸣</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1496670831612078" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1496670831612078/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>用 blue-collar / construction 身份标签切入，强调“我知道你遇到的就是这个问题”。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>人群身份标签会让用户觉得“这是给我看的”。如果 Powster 锁定骑行/跑步/户外通勤，也可以复制这种点名式开场。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>先点身份，再解决问题，用户会更愿意听。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>点名人群 -&gt; 产品解释 -&gt; 场景泛化 -&gt; 配件/质感补充。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>身份定向</li><li>强相关感</li><li>实用主义</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>弱 offer，靠产品可用性。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Eyewear Insider 发布的素材主要围绕“蓝领身份共鸣”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/1496670831612078/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-10s</td><td>Hook</td><td>are you a blue collar worker then you know e...</td><td>are you a blue collar worker then you know exactly what I&#x27;m talking do you work construction then you know exactly what </td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>10s-25s</td><td>机制/卖点</td><td>and get you a pair of these these are sungla...</td><td>and get you a pair of these these are sunglasses that fit right over top of your glasses they clip in and now you got bo</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>25s-33s</td><td>机制/卖点</td><td>seals or nothing if you guys would like some...</td><td>seals or nothing if you guys would like some I&#x27;ll leave you a link below these are versatile sunglasses suitable for any</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>33s-46s</td><td>收口</td><td>they&#x27;re UV protected polarized lens high def...</td><td>they&#x27;re UV protected polarized lens high definition lens with anti-glare frame and they come with a screwdriver and a po</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>改写为“如果你近视还经常骑车/晨跑/打球，你一定懂这个痛点”。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要使用和 Powster 客群不匹配的蓝领语境。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>拍一条“点名近视运动人群”的定向版素材。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>开头直接喊用户身份</li><li>后面只讲最相关 2-3 个卖点</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>工作/运动前准备</li><li>近视镜+太阳刺眼</li><li>新眼镜解决</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>具体身份场景</li><li>镜片特写</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>前 2 秒必须点名用户</li><li>节奏不要拖</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做一条“近视骑行人，你一定懂隐形眼镜被风吹干的感觉”版本。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1524928802132138">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Kapvoe Sport</h3>
+                  <p>和另一条 Kapvoe 类似，偏镜架/镜面动态展示，胜在外观，不胜在教育。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">低优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1524928802132138/poster.jpg" src="assets/1524928802132138/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 11.6s</span>
+                    <span>存活 94 天</span>
+                    <span>Hook 纯视觉展示</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1524928802132138" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1524928802132138/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>和另一条 Kapvoe 类似，偏镜架/镜面动态展示，胜在外观，不胜在教育。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>No spoken audio from the local MP4 (or audio absent); teardown is visual-first from keyframes and on-screen moments.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>适合给已经知道产品逻辑的人看，补外观欲望。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>视觉快切抓眼，不解释。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>外观亮相 -&gt; 运动佩戴 -&gt; 品牌露出。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>颜值驱动</li><li>运动氛围</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>弱。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Kapvoe Sport 发布的素材主要围绕“纯视觉展示”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/1524928802132138/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>视觉 Hook</td><td>镜片与上脸画面快速闪现</td><td>No spoken audio</td><td>无声情况下先靠画面和标题抓住停留。</td></tr><tr><td>3-6s</td><td>视觉说明</td><td>展示包裹镜面与运动姿态</td><td>No spoken audio</td><td>用画面或屏幕字解释产品定位与利益。</td></tr><tr><td>6-9s</td><td>视觉证明</td><td>通过侧脸/反光镜面强调造型感</td><td>No spoken audio</td><td>用持续同屏信息强化专业度或适用人群。</td></tr><tr><td>9-12s</td><td>视觉收口</td><td>收回产品完整造型，作为记忆点封板</td><td>No spoken audio</td><td>在短时长内重复品牌或主张，完成记忆。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>用作 Powster 第二层素材，展示“像普通潮流太阳镜一样好看”。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要把这类片子作为首发主力。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>补一条纯视觉颜值片。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>无口播</li><li>一句大字标题</li><li>强调 shield 外观</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>走位转头</li><li>镜面反射</li><li>跑动/骑行</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>高颜值模特</li><li>逆光环境</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>更短更快</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做 2 个 8 秒版本，分别强调“好看”和“包裹”。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1555681865739878">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>SportRx</h3>
+                  <p>“戴隐形骑车太干”是强痛点，15 秒内完成问题到解决的闭环，非常适合冷启动。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">高优先级</span>
+                  <span class="badge alt">适合冷启动拉停滑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1555681865739878/poster.jpg" src="assets/1555681865739878/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 15.1s</span>
+                    <span>存活 54 天</span>
+                    <span>Hook 隐形眼镜痛点</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1555681865739878" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1555681865739878/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>“戴隐形骑车太干”是强痛点，15 秒内完成问题到解决的闭环，非常适合冷启动。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>这条片子强在极度克制。音轨只讲一件事: 戴隐形骑车会干涩难受。关键帧也只服务这件事: 骑行器材、痛点字幕、上脸骑行结果、品牌收尾。脚本和画面没有分心去讲更多参数，所以 15 秒里能完成“你有这痛点吗 -&gt; 这就是解决方案 -&gt; 结果更舒服”的完整转化链。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>一句真实抱怨就能让大量近视运动用户停下来。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>隐形眼镜痛苦 -&gt; 换成 prescription cycling sunglasses -&gt; 立即舒适。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>替代方案缺陷</li><li>即时改善</li><li>真实体验口播</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>几乎无 offer，靠强痛点。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>关键帧的画面序列非常干净：先给自行车与把位建立运动场景，再用大字字幕点出 contacts irritation，随后直接切到骑手佩戴 prescription sunglasses 骑行，最后收品牌页。音轨与画面都在服务同一个单点痛苦，所以信息吸收效率极高。</p><div class="keyframe-strip"><img src="assets/1555681865739878/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>首帧先用车轮和骑行器材锁定“这是给骑行人看的”。</li><li>第二帧大字直接把隐形眼镜 irritation 视觉化。</li><li>中间有强曝光光斑和户外骑行，强化风、光、干涩联想。</li><li>后两帧稳定骑行和品牌页完成问题到结果闭环。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-5s</td><td>Hook</td><td>I used to ride with contacts, but the wind w...</td><td>I used to ride with contacts, but the wind would dry my eyes out every time it was brutal.</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>5s-11s</td><td>机制/卖点</td><td>Then I tried these prescription cycling sung...</td><td>Then I tried these prescription cycling sunglasses from SportRx and wow, no more irritation,</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>11s-15s</td><td>收口</td><td>just queer vision and total comfort, game ch...</td><td>just queer vision and total comfort, game changer.</td><td>用一句总结或行动提示收住信息。</td></tr><tr><td>11s-15s</td><td>收口</td><td>just queer vision and total comfort, game ch...</td><td>just queer vision and total comfort, game changer.</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>极短、极干净的 9:16 UGC/brand hybrid。先用器材与字幕给场景和痛点，再快速切到骑行中的结果镜头。刷新快，但每个镜头只承担一个职责，属于典型的 single-problem single-solution 短片。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>这是 Powster 最值得直接测试的母题之一。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要只说“更舒服”，要具体说风吹干、刺激、流泪、看不清。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>拍一条 15 秒高效率冷启动片。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>第一句就是痛点</li><li>第二句给方案</li><li>第三句给结果</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>迎风骑行 close-up</li><li>眯眼/揉眼</li><li>换镜后稳定输出</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>风感镜头</li><li>骑行 POV</li><li>脸部特写</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>不超过 15 秒</li><li>字幕紧贴口播</li><li>前 3 秒必须进痛点</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>优先拍“contacts dry out my eyes”中文/英文双版本。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1634147197994712">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Saolar</h3>
+                  <p>用 FAQ 形式正面回答“能不能配近视”，非常适合处理评论区常见疑问。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1634147197994712/poster.jpg" src="assets/1634147197994712/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 42.6s</span>
+                    <span>存活 99 天</span>
+                    <span>Hook FAQ 教育</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1634147197994712" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1634147197994712/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>用 FAQ 形式正面回答“能不能配近视”，非常适合处理评论区常见疑问。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>这条不是在制造冲动，而是在拆理解障碍。音轨逐步回答“能不能配近视、会收到什么、怎么下单”，关键帧又同步给出成品佩戴、insert 特写和网页商品页，所以用户不是听完一个抽象答案，而是看着整个流程被走完。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>把用户最常问的问题本身当作钩子。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>提问 -&gt; 回答 -&gt; 展示 insert 结构 -&gt; 告诉你如何下单。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>疑虑拆解</li><li>流程清晰</li><li>客服感支持</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>无强促销，重解释。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>关键帧能看见这是一条“FAQ + 购买路径”视频：真人边走边说，随后把 insert 单独拿在手里展示，再切到移动端商品页，最后回到上脸实拍。音轨同步解释 order flow 和 prescription insert，所以这条片子的强项不是情绪，而是把理解门槛降到最低。</p><div class="keyframe-strip"><img src="assets/1634147197994712/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>真人户外佩戴先证明成品外观。</li><li>手持 insert 的单独特写把结构讲清楚。</li><li>中段直接切手机商品页和 Rx 标识，购买路径可见。</li><li>结尾回到户外佩戴，形成“看到成品 -&gt; 理解结构 -&gt; 知道怎么买”的闭环。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-9s</td><td>Hook</td><td>Do Say Ola glasses come with Prescription Le...</td><td>Do Say Ola glasses come with Prescription Lenses? Yes, absolutely, and you can even order them directly on our website.</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>9s-22s</td><td>机制/卖点</td><td>When you order a pair from the Say Ola websi...</td><td>When you order a pair from the Say Ola website, you&#x27;ll receive your sunglasses along with a Prescription Insert. This in</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>22s-35s</td><td>机制/卖点</td><td>Just choose your sunglasses, click on Add Pr...</td><td>Just choose your sunglasses, click on Add Prescription Lenses, and then enter the values from your Prescription. Don&#x27;t w</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>35s-42s</td><td>CTA</td><td>Once that&#x27;s done, you&#x27;re all set. You can fi...</td><td>Once that&#x27;s done, you&#x27;re all set. You can finalize your order, visit us anytime at sayolar.com.</td><td>在理解和信任建立后，把动作要求补齐。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>户外 walking-talking 和手机商品页录屏混剪。它没有复杂摄影，但每个镜头都服务 FAQ：成品外观、insert 结构、购买界面、佩戴结果。属于很强的信息型视觉工程。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>Powster 很适合做 FAQ 短片，尤其如果用户会关心近视度数、定制流程、多久发货。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>FAQ 不适合单独承担大规模拓量，更适合 warm 或评论回复广告。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做一条解答型广告，降低下单疑虑。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>标题即问题</li><li>回答尽量一句一层</li><li>流程图式表达</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>镜片/insert 近景</li><li>网页下单录屏</li><li>成品佩戴</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>网站下单画面</li><li>产品结构拆解</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>信息清楚比花哨更重要</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做一条“近视怎么配？下单要不要验光单？”的 FAQ 片。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1777983716409757">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Saolar</h3>
+                  <p>把 photochromic、运动场景、近视定制一次讲全，适合中后层把价值讲透。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">高优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1777983716409757/poster.jpg" src="assets/1777983716409757/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 61.0s</span>
+                    <span>存活 268 天</span>
+                    <span>Hook 功能全讲型</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=1777983716409757" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1777983716409757/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>把 photochromic、运动场景、近视定制一次讲全，适合中后层把价值讲透。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>它不是靠一个爆点吃完全部，而是靠“每个卖点都有对应画面”来建立价值感。音轨讲 photochromic 时，画面给 outdoor 使用；讲 prescription options 时，画面切到网页与试戴；讲 any sport 时，模特佩戴镜头持续出现。所以观众感受到的不是参数堆砌，而是这副眼镜在真实使用和购买流程里都已经被解释清楚。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>用“这才是运动眼镜该有的样子”做价值宣言，再层层展开。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>价值主张 -&gt; 光变功能 -&gt; 场景代入 -&gt; prescription 方案 -&gt; CTA。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>品类定义权</li><li>多卖点串联</li><li>场景想象</li><li>价值感建立</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>无强促销，重产品逻辑。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>关键帧能看出这是一条“完整解释型”视频：前两帧先给产品 hero shot 和桌面静物建立产品感，中段切模特户外佩戴与林地行进，把运动使用场景落地，后段再切网页商品页和室内上脸，完成从产品认知到下单路径的闭环。音轨此时同步讲 photochromic、运动用途和 prescription options。</p><div class="keyframe-strip"><img src="assets/1777983716409757/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>开头 hero shot 把 shield 外观直接打给观众。</li><li>桌面包装与产品静物补了产品感，不只是口播。</li><li>中段大量 outdoors 上脸镜头，把 any sport 说法落在真人佩戴。</li><li>后段网页 PDP 和室内试戴把购买路径也讲清楚。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-12s</td><td>Hook</td><td>This is how sport eyewear should be. Hello a...</td><td>This is how sport eyewear should be. Hello and welcome to our channel today. We&#x27;re absolutely stoked to show you this ne</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>12s-26s</td><td>机制/卖点</td><td>This is a next-level solution designed with ...</td><td>This is a next-level solution designed with real athletes in mind. Solar cuts the price by 4, while still giving you the</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>26s-39s</td><td>机制/卖点</td><td>Let&#x27;s talk lenses, Solar uses epic, high-per...</td><td>Let&#x27;s talk lenses, Solar uses epic, high-performance, Photochromic tech. Which means you need to picture this. You&#x27;re bl</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>39s-52s</td><td>机制/卖点</td><td>No stopping, no switching, just clear vision...</td><td>No stopping, no switching, just clear vision and total focus. I have never experienced shades like this before. And if y</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>52s-59s</td><td>收口</td><td>This is how sport eyewear should be. Try to ...</td><td>This is how sport eyewear should be. Try to pair in yourself today. Woo! Now that&#x27;s what I&#x27;m talking about!</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>典型 creator-led explainers。首帧是产品 hero shot，随后在桌面静物、户外佩戴、网页商品页和室内试戴之间切换。画面刷新中高频，每次切换都在承接音轨讲的下一个卖点，属于“卖点分段 + 画面分段同步”的稳健长版结构。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>Powster 很适合复刻这类 45-60 秒的解释型版本，用于高意向受众与落地页承接。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>别把每个卖点都讲成一行参数，要始终贴着真实运动场景说。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>拍一条完整价值解释片，服务高客单转化。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>一句品类宣言</li><li>每个卖点都配场景</li><li>最后收在 clear vision + style</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>山路明暗切换</li><li>镜片变化示意</li><li>近视用户佩戴</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>光变效果镜头</li><li>不同光线场景</li><li>运动员素材</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>节奏分段明确</li><li>每段有小标题</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做一条 45-60 秒的“为什么近视运动用户终于有像样选择”解释片。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-2525391594528706">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Tifosi</h3>
+                  <p>与另一条 Tifosi 结构相同，证明“单卖点短片”可反复生产。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 cold/warm 都可</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/2525391594528706/poster.jpg" src="assets/2525391594528706/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 22.5s</span>
+                    <span>存活 112 天</span>
+                    <span>Hook 可换镜片卖点</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=2525391594528706" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/2525391594528706/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>与另一条 Tifosi 结构相同，证明“单卖点短片”可反复生产。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>重复投不同版位，本身说明品牌认为这套脚本能稳定解释产品。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>简短反问 + 迅速产品证明。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>问题抛出 -&gt; 功能演示 -&gt; 场景归因。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>高理解效率</li><li>易复制量产</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>无。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Tifosi 发布的素材主要围绕“可换镜片卖点”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/2525391594528706/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-6s</td><td>Hook</td><td>Bet your sunglasses can&#x27;t do this. The Moab ...</td><td>Bet your sunglasses can&#x27;t do this. The Moab lights are made for cycling. And the best part?</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>6s-12s</td><td>机制/卖点</td><td>The lenses are interchangeable. This mirrore...</td><td>The lenses are interchangeable. This mirrored lens has a dark smoke tint. Perfect for sunny days like this.</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>12s-20s</td><td>展开</td><td>Then there&#x27;s the AC red lens that&#x27;s perfect ...</td><td>Then there&#x27;s the AC red lens that&#x27;s perfect for cloudy conditions. Then you got the clear lens that&#x27;s perfect for night </td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>20s-23s</td><td>收口</td><td>You gotta see why everyone&#x27;s making the swit...</td><td>You gotta see why everyone&#x27;s making the switch to Tefosi.</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>Powster 可以围绕同一脚本量产多个卖点版本。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>避免重复画面完全一样，至少换人群或场景。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>为量产测试提供模板。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>统一开头模板</li><li>中间只换卖点</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>同模板不同素材池</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>可复用的场景素材库</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>模板化批量生产</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做 3 条模板化素材：好看、稳、清晰。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-2775018506223564">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Myliia Eyewear</h3>
+                  <p>“不要再在 glasses 和 sunglasses 之间二选一”非常直白，适合大盘教育。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合冷启动拉停滑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/2775018506223564/poster.jpg" src="assets/2775018506223564/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 52.4s</span>
+                    <span>存活 29 天</span>
+                    <span>Hook 不用二选一</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=2775018506223564" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/2775018506223564/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>“不要再在 glasses 和 sunglasses 之间二选一”非常直白，适合大盘教育。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>对眼镜品类，用户最熟悉的就是切换麻烦，这个主题永远成立。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>通过重复“不要选来选去”把问题牢牢记住。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>不能兼得 -&gt; 产品结构解释 -&gt; 风格/颜色补充 -&gt; CTA。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>问题简单明确</li><li>口播可理解性高</li><li>选择成本下降</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>样式颜色丰富，增加审美选择。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Myliia Eyewear 发布的素材主要围绕“不用二选一”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/2775018506223564/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-11s</td><td>Hook</td><td>Your sunglasses will fit right over your gla...</td><td>Your sunglasses will fit right over your glasses and you will never know that. No more having to decide between these an</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>11s-23s</td><td>机制/卖点</td><td>These sunglasses fit right over. Nobody&#x27;s ev...</td><td>These sunglasses fit right over. Nobody&#x27;s ever gonna know what, no. They won&#x27;t, you wanna know why? It&#x27;s because it has </td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>23s-33s</td><td>展开</td><td>and they protect your eyes from all those ha...</td><td>and they protect your eyes from all those harmful rays, almost all of them, and they&#x27;re the most amazing things. This ri</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>33s-48s</td><td>展开</td><td>pink on black, whatever you want. They have ...</td><td>pink on black, whatever you want. They have the color that you like, but they&#x27;re so comfortable, they don&#x27;t slide down, </td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>48s-53s</td><td>收口</td><td>So don&#x27;t choose between your glasses and you...</td><td>So don&#x27;t choose between your glasses and your sunglasses when you&#x27;re driving or doing things right down there above my n</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>Powster 可以升级成“终于不用在清晰、包裹、好看之间三选一”。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要只讲日常驾驶，必须拉回运动性能。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做一条大盘认知教育片。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>先说旧世界只有二选一</li><li>再说新方案全都要</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>两副眼镜来回切</li><li>新眼镜上脸</li><li>运动/日常双场景</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>两副旧眼镜道具</li><li>多颜色款</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>关键词重复出现</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“三选一 vs 全都要”结构。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-855515207124261">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Saolar</h3>
+                  <p>从 gift 切入降低销售感，同时自然带出轻量、耐用、光变、近视可配。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/855515207124261/poster.jpg" src="assets/855515207124261/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 71.4s</span>
+                    <span>存活 100 天</span>
+                    <span>Hook 送礼角度</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=855515207124261" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/855515207124261/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>从 gift 切入降低销售感，同时自然带出轻量、耐用、光变、近视可配。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>送礼视角很适合把高客单产品说得“值得”。它不是冲动消费，而是有心意、会被长期使用的礼物。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>避开“卖给自己”的防御，改成“送给骑行者”的推荐。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>送礼难题 -&gt; 为什么这份礼物不会错 -&gt; 产品利益点 -&gt; 情感收尾。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>礼物语境</li><li>价值正当化</li><li>实用性证明</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>无促销，重礼物价值。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Saolar 发布的素材主要围绕“送礼角度”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/855515207124261/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-14s</td><td>Hook</td><td>if you&#x27;re looking for the perfect gift for a...</td><td>if you&#x27;re looking for the perfect gift for a cyclist. Honestly, look no further. I&#x27;ve found something useful, high quali</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>14s-32s</td><td>展开</td><td>He was grinning from ear to ear. The problem...</td><td>He was grinning from ear to ear. The problem with cyclists is that they already have tons of gear and you never know wha</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>32s-48s</td><td>机制/卖点</td><td>They&#x27;re light, comfortable, durable, and the...</td><td>They&#x27;re light, comfortable, durable, and the lenses automatically adapt to the light. And if the person wears prescripti</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>48s-59s</td><td>展开</td><td>When the sun comes out, they darken. You nev...</td><td>When the sun comes out, they darken. You never switch glasses, you never adjust anything. It&#x27;s practical, simple. And ev</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>59s-1:12</td><td>收口</td><td>it&#x27;s one of the most useful cycling gifts he...</td><td>it&#x27;s one of the most useful cycling gifts he&#x27;s ever received. If you want to give something beautiful, reliable, and act</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>节日、父亲节、生日节点可以直接借这个角度。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>非节庆时不要把 gift 当唯一主角。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>补节日节点创意。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>先说送礼难</li><li>再说为什么不会买错</li><li>最后强调长期使用</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>送礼拆盒</li><li>骑行者试戴</li><li>不同光线场景</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>礼盒/包装</li><li>亲友互动素材</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>情绪稍暖一点</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>为父亲节/生日季做 gift angle 版本。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-870886878839521">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>SAINT Eyewear</h3>
+                  <p>非常直接地反击“我不想花 300-400 美元做 prescription sunnies”，把价格阻力变成购买理由。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">高优先级</span>
+                  <span class="badge alt">适合冷启动拉停滑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/870886878839521/poster.jpg" src="assets/870886878839521/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 95.6s</span>
+                    <span>存活 130 天</span>
+                    <span>Hook 价格锚点反击</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=870886878839521" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/870886878839521/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>非常直接地反击“我不想花 300-400 美元做 prescription sunnies”，把价格阻力变成购买理由。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>它厉害在于正面承认价格异议，而不是回避。音轨直接说不想花 300-400 刀做 prescription sunnies，关键帧同时不断展示旧眼镜、附加方案和更酷的 shield 外观，所以观众会自然完成对比: 原来我不是在买一个“便宜替代”，而是在买一个更顺手、也更好看的解法。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>先承认老方案又贵又不爽，再给出更轻松的新选择。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>吐槽旧方案贵又滑 -&gt; 展示新方案稳定 -&gt; 款式选择 -&gt; BOGO offer 收尾。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>价格锚点</li><li>痛点吐槽</li><li>款式选择</li><li>优惠刺激</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>买一送一，强促销。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>这条片子的关键帧非常统一，几乎全程都是车内原生口播，但画面内不断切换不同镜型与上脸效果。前半段先展示普通眼镜和夹/附加方案，中后段连续展示不同色片与运动 shield 外观，音轨同步吐槽高价 prescription sunnies 与滑落问题，所以“价格阻力 + 外观替代 + 实际上脸”是同时成立的。</p><div class="keyframe-strip"><img src="assets/870886878839521/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>全程车内自拍，原生感很强。</li><li>前两帧就在普通眼镜和运动镜之间切换，问题非常直观。</li><li>后半段连续展示不同色片和 shield 款式，替用户回答“会不会不好看”。</li><li>画面没什么复杂转场，但上脸变化本身就是刷新。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-21s</td><td>Hook</td><td>what is this you know I move my head they fa...</td><td>what is this you know I move my head they fall down my nose I kind of want to be able to see so I wear my glasses but it</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>21s-42s</td><td>展开</td><td>called Saint and they are by their name Sain...</td><td>called Saint and they are by their name Saint the cool I want to be able to ride my bike I&#x27;ve got sports they clip right</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>42s-1:09</td><td>证明</td><td>be cool to slide on my driving glasses same ...</td><td>be cool to slide on my driving glasses same thing they don&#x27;t slide around they&#x27;ve got four different shades it&#x27;s got the</td><td>给出真实反馈或视觉证据，降低怀疑。</td></tr><tr><td>1:09-1:30</td><td>证明</td><td>they&#x27;re absolutely amazing I can finally rid...</td><td>they&#x27;re absolutely amazing I can finally ride my road bike be able to see the stop signs not worry about them sliding of</td><td>给出真实反馈或视觉证据，降低怀疑。</td></tr><tr><td>1:30-1:37</td><td>CTA</td><td>know get two of them free I love it Saints i...</td><td>know get two of them free I love it Saints it&#x27;s wonderful I can&#x27;t stand up but then</td><td>在理解和信任建立后，把动作要求补齐。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>低制作成本的车内 UGC。首帧就是真人脸部，之后靠摘戴、换镜、拿着旧眼镜对比来制造刷新。没有复杂场景，但信息非常聚焦：旧方案贵且滑，新方案更聪明且更酷。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>Powster 可以拍“想要 shield 外观，但又不想花 400 刀做一副丑丑的 prescription sports glasses”。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要只说便宜，必须同时证明看起来好、运动里稳。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做一条价格合理性解释片。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>先说传统方案为什么贵</li><li>再说这类新方案为什么更聪明</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>普通眼镜滑落</li><li>高价标签文字</li><li>新镜上脸运动</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>价格对比大字</li><li>运动场景</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>口播原生感强一点</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>优先做一条“200 刀到底值不值”脚本，主动回应价格异议。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-883239004328589">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Rendezvous Sunglasses</h3>
+                  <p>偏态度和氛围，不承担教育功能，更适合参考节奏与酷感。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">低优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/883239004328589/poster.jpg" src="assets/883239004328589/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 29.5s</span>
+                    <span>存活 43 天</span>
+                    <span>Hook 音乐/态度 montage</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=883239004328589" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/883239004328589/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>偏态度和氛围，不承担教育功能，更适合参考节奏与酷感。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Local MP4 has audio, but Whisper output is weak / lyric-like and not reliable as VO; teardown is visual-primary with transcript treated as low-confidence support.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>对 Powster 的帮助主要在审美层：如何把镜面、速度、街头感拍得更像时尚视频。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>音乐和姿态先行，信息基本靠画面。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>情绪 -&gt; 造型 -&gt; 态度。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>风格感</li><li>品牌调性</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>无。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Rendezvous Sunglasses 发布的素材主要围绕“音乐/态度 montage”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/883239004328589/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>视觉 Hook</td><td>音乐和态度画面先行，建立风格而不是教育</td><td>Weak/lyric-like audio</td><td>无声情况下先靠画面和标题抓住停留。</td></tr><tr><td>3-10s</td><td>视觉说明</td><td>快速切换佩戴镜头与面部特写，主打气质与穿搭兼容</td><td>Weak/lyric-like audio</td><td>用画面或屏幕字解释产品定位与利益。</td></tr><tr><td>10-20s</td><td>视觉证明</td><td>继续用镜面、脸部与动态镜头强化态度风格</td><td>Weak/lyric-like audio</td><td>用持续同屏信息强化专业度或适用人群。</td></tr><tr><td>20-30s</td><td>视觉收口</td><td>留产品完成态和品牌感，让观众记住造型而非信息</td><td>Weak/lyric-like audio</td><td>在短时长内重复品牌或主张，完成记忆。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>可借镜头语言，不可借信息结构。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要指望这类片子解释清楚近视痛点。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做品牌调性的风格参照。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>尽量少文字</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>连续 pose / 骑行 / 街拍</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>高质感摄影场景</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>音乐卡点为主</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>把它放进品牌片参考，而不是销售片参考。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-905714538598886">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Saolar</h3>
+                  <p>店员/顾问口吻强化专业度，把 photochromic 和安全性讲得更可信。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/905714538598886/poster.jpg" src="assets/905714538598886/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 27.8s</span>
+                    <span>存活 53 天</span>
+                    <span>Hook 专家顾问背书</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=905714538598886" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/905714538598886/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>店员/顾问口吻强化专业度，把 photochromic 和安全性讲得更可信。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>相比 UGC 夸产品，这类“bike tech advisor”角色更像专业建议，适合高客单产品去掉吹嘘感。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>专家角色本身就是信任杠杆。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>自报身份 -&gt; 我们懂骑手需求 -&gt; 功能解释 -&gt; 安全和省钱。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>专家背书</li><li>专业语境</li><li>安全性</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>一副搞定多场景，省钱。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>已从同一支本地视频抽取 6 帧 contact sheet。结合画面可见证据，这条由 Saolar 发布的素材主要围绕“专家顾问背书”推进：首帧先建立人群/产品/场景识别，中段通过上脸、手持产品或户外使用镜头承接音轨，尾段再回到结果或 CTA。它的关键不是镜头多，而是画面变化始终在服务同一个转化论点。</p><div class="keyframe-strip"><img src="assets/905714538598886/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>已生成 6 帧 contact sheet，供时间轴与画面对应查看。</li><li>首帧主要承担人群/场景/产品识别，决定停滑。</li><li>中段关键帧用于证明口播里的机制、演示或结果，不只是做颜值展示。</li><li>尾段关键帧通常承担品牌露出、结果确认或 CTA 收口。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-8s</td><td>Hook</td><td>Hi, I&#x27;m Jason, Bike Tech Advisor at Salar. H...</td><td>Hi, I&#x27;m Jason, Bike Tech Advisor at Salar. Here, cycling is part of our daily life. We know what riders actually need. O</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>8s-15s</td><td>机制/卖点</td><td>Every product we offer has been tested on th...</td><td>Every product we offer has been tested on the road. We talk fit, comfort, vision, safety, just like riders do together. </td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>15s-22s</td><td>展开</td><td>to changing light, getting lighter or darker...</td><td>to changing light, getting lighter or darker as conditions shift. The result is stable vision, less eye strain, and more</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>22s-28s</td><td>收口</td><td>One pair for every ride, saving you real mon...</td><td>One pair for every ride, saving you real money. Behind this logo, team is here to help you find the right pair. This is </td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>已用 contact sheet 重新校正视觉结构：首帧明确主题，中段用上脸或产品动作推进理解，尾段回到结果/品牌/CTA。对这类短视频来说，真正有效的不是复杂机位，而是每次切换都让观众更接近购买判断。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>Powster 可以拍“骑行店老板/资深骑手顾问”版，而不是永远只有网红口播。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>专家口吻要自然，不能像硬演。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做专业可信的解释片。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>先立身份</li><li>再讲为什么靠谱</li><li>最后收在实际利益</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>店铺/工作台</li><li>镜片讲解</li><li>上路镜头</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>门店/ workshop 场景</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>信息简洁专业</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>补一条“资深骑行顾问推荐”风格素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-933277682721744">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Myliia Eyewear</h3>
+                  <p>用雪地反光这种强烈场景，把“看不清/刺眼”放大到用户无法忽视。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合冷启动拉停滑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/933277682721744/poster.jpg" src="assets/933277682721744/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 37.8s</span>
+                    <span>存活 29 天</span>
+                    <span>Hook 强 glare 痛点</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=933277682721744" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/933277682721744/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>用雪地反光这种强烈场景，把“看不清/刺眼”放大到用户无法忽视。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>因为它选了一个视觉上非常强烈的痛点场景。音轨说 sun glare is brutal、lights sneaking in from the side，关键帧同时给雪地反光、刺眼表情和大面积包裹式镜片上脸，所以用户几乎不用想象，就能马上理解为什么这类产品比普通 sunglasses 更有意义。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>先让用户感到不舒服，再展示一戴就缓解。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>强反光场景 -&gt; 产品戴上去 -&gt; glare 消失 -&gt; 场景扩展。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>视觉对比</li><li>即时缓解</li><li>场景夸张但真实</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>无。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>关键帧显示雪地高反光场景始终贯穿全片。前半段人物在雪地里指向刺眼问题，后半段换到近景口播与户外走动，持续用红色镜片上脸画面强化“戴上去就舒服了”的效果。音轨讲 glare、侧面漏光、regular sunglasses 不适配 prescription，和画面是直接同向的。</p><div class="keyframe-strip"><img src="assets/933277682721744/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>雪地和高反光环境本身就是第一层 hook。</li><li>人物多次摸脸和指向眼睛，强化“刺眼”感受。</li><li>中后段靠大面积红镜片上脸画面建立结果感。</li><li>场景几乎不换，说明这条片子是用同一痛点反复加深记忆。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-11s</td><td>Hook</td><td>I don&#x27;t know about you, but when snow&#x27;s on t...</td><td>I don&#x27;t know about you, but when snow&#x27;s on the ground, the glare hurts my eyes about 10 times worse. These are fit over </td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>11s-20s</td><td>展开</td><td>Watch the glare disappear when you put these...</td><td>Watch the glare disappear when you put these on. They&#x27;re polarized, they&#x27;re lightweight, and they don&#x27;t squeeze your nos</td><td>补充使用场景或利益点，让理解继续推进。</td></tr><tr><td>20s-29s</td><td>机制/卖点</td><td>They stay put, driving, walking the dog, run...</td><td>They stay put, driving, walking the dog, running errands, and even cycling. Regular sunglasses, they don&#x27;t work with you</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>29s-38s</td><td>收口</td><td>If you&#x27;re tired of sun glare, but you need y...</td><td>If you&#x27;re tired of sun glare, but you need your prescription, these just make life easier. I saved them for you right do</td><td>用一句总结或行动提示收住信息。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>强场景型 UGC。几乎所有镜头都在雪地高反光环境中，靠远景 walking talk、近景 talking head 和上脸结果镜头完成刷新。字幕中等，画面优势在于环境本身已经提供了不适感。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>拍更强的 before/after：风吹流泪、逆光眯眼、树荫切换。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要只讲“偏光”概念，最好让用户看见效果变化。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>做一条强视觉对比教育片。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>先丢一个难受场景</li><li>立刻展示解决前后</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>雪地/逆光</li><li>戴上眼镜 POV</li><li>稳定前进</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>高反差光线</li><li>POV 拍法</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>before/after 要明显</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>做一条逆光骑行/跑步的视觉对比片。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-983731640353381">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>SportRx</h3>
+                  <p>这是最完整也最适合 Powster 的参考之一：先把“普通 prescription cycling sunglasses 为什么不好”拆解，再给出 sports-specific 新方案。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">高优先级</span>
+                  <span class="badge alt">适合冷启动拉停滑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/983731640353381/poster.jpg" src="assets/983731640353381/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 111.2s</span>
+                    <span>存活 272 天</span>
+                    <span>Hook 旧方案拆解对比</span>
+                    <span>CTA Shop Now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library/?id=983731640353381" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/983731640353381/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>这是最完整也最适合 Powster 的参考之一：先把“普通 prescription cycling sunglasses 为什么不好”拆解，再给出 sports-specific 新方案。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>Audio-derived transcript from local MP4 via Whisper; keyframe contact sheet extracted locally from the same video for timeline alignment.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>spoken-audio-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>这条片子有效，是因为它没有空喊“更专业”，而是先让观众看见旧方案为什么失败，再给出新方案长什么样。音轨里有 front-heavy、no grip、not meant for sports 这些具体批评，关键帧里又不断拿旧镜、新镜和不同镜片上脸对比，所以观众会在脑中建立一个更高的判断标准，而不仅仅是记住品牌名。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>先放大失败体验，再引出真正的 gold standard。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>失败现场 -&gt; 旧方案缺陷分析 -&gt; 新方案优势 -&gt; 额外品牌保障 -&gt; CTA。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>对比教育</li><li>行业专业性</li><li>多层风险逆转</li><li>产品标准重塑</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>专家 optician + 宽松退货 + 免费单光处方。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>关键帧显示这条主要是桌面 talking-head 对比片。前两帧先拿旧眼镜和新眼镜做实物对照，中段开始连续更换不同骑行镜，后段坐在镜头前解释 unique、free prescription 等保障。音轨同样是先拆旧方案缺陷，再定义 sports-specific 新标准，所以画面和脚本都在做“对比式教育”。</p><div class="keyframe-strip"><img src="assets/983731640353381/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>首帧就拿旧眼镜入镜，先给失败对象。</li><li>中间多次上脸不同镜片/不同镜型，让“新标准”可视化。</li><li>后半段回到 talking head，开始讲 optician、return policy、free prescription。</li><li>桌面环境稳定，注意力集中在对比和解释本身。</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0s-23s</td><td>Hook</td><td>Wanna see the problem with prescription cycl...</td><td>Wanna see the problem with prescription cycling sunglasses? That&#x27;s it right there. I hit a pot goal, and now they&#x27;re dan</td><td>先抓住目标人群注意力，让观众立刻判断“这是不是在说我”。</td></tr><tr><td>23s-45s</td><td>机制/卖点</td><td>and that is Sport RX. These are their Olsen&#x27;...</td><td>and that is Sport RX. These are their Olsen&#x27;s, I love these things. Obviously, these are meant for sports, they&#x27;re super</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>45s-1:07</td><td>机制/卖点</td><td>These are obviously for indoor riding. They&#x27;...</td><td>These are obviously for indoor riding. They&#x27;re clear lenses, but I also have these other ones that I&#x27;m actually taking w</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>1:07-1:32</td><td>机制/卖点</td><td>to the sun, they darken, and these are gonna...</td><td>to the sun, they darken, and these are gonna be perfect for the twilight racing I&#x27;m doing. And a couple of things, &#x27;caus</td><td>把产品为什么成立讲清楚，避免只剩口号。</td></tr><tr><td>1:32-1:49</td><td>CTA</td><td>on their website, and then also they have a ...</td><td>on their website, and then also they have a very lenient return policy. If you don&#x27;t like what you buy, send it back, th</td><td>在理解和信任建立后，把动作要求补齐。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>室内桌面 talking-head 为主，辅以实物拿在手上的 close-up 和连续上脸切换。刷新节奏不靠场景变化，而靠“旧方案 vs 新方案”的对象变化。字幕轻到中等，重点靠主持人的可信度和实物对比驱动。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前 2-3 秒若能让目标用户立刻认出“这是我自己的痛点”，留存会明显高于只展示外观的素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>Powster 很适合做“普通近视镜/普通 Rx sunglasses/隐形眼镜”三套旧方案拆解，再给出新标准。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要把视频做得太长太散，Powster 版本建议收在 35-60 秒。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>拍一条能同时教育和转化的主力视频。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>先展示失败片段</li><li>列 3 个旧方案问题</li><li>再定义 Powster 新标准</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>坑洞/震动导致眼镜晃动</li><li>镜架局部对比</li><li>新镜稳定骑行</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>失败演示素材</li><li>运动 close-up</li><li>品牌保障文案</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>前段冲突强</li><li>中段对比清晰</li><li>后段补保障</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>把它作为 Powster 主力长版蓝本，先做英文版再做中文/字幕版。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1221450619550009">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>E-Optician</h3>
+                  <p>虽然无口播，但它把“高度数也能打球”的 niche 痛点做成极短强识别卡片，适合借来做 Powster 的细分人群版本。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">中优先级</span>
+                  <span class="badge alt">适合 warm traffic 降疑虑</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell">
+                    <video controls preload="metadata" poster="assets/1221450619550009/poster.jpg" src="assets/1221450619550009/video.mp4"></video>
+                  </div>
+                  <div class="media-meta">
+                    <span>时长 12.0s</span>
+                    <span>存活 49 天</span>
+                    <span>Hook 无声文字卡 + 运动场景</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1221450619550009" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1221450619550009/video.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.e-optician.com/pages/progear-baseball-advertorial#shop" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>虽然无口播，但它把“高度数也能打球”的 niche 痛点做成极短强识别卡片，适合借来做 Powster 的细分人群版本。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>No spoken audio from the local MP4 (or audio absent); teardown is visual-first from keyframes and on-screen moments.</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>它不试图说服所有人，而是用棒球和“high and strong prescriptions”这个罕见文案组合把真正有需求的人直接筛出来；关键帧重复同一信息，反而强化了记忆。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>0-3 秒直接把“Baseball Eyeguards For High and Strong Prescriptions”打在棒球手套画面上，属于视觉标题钩子。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>整条几乎是同一主视觉，通过标题 + 三条 checklist 完成定位，不靠讲故事，靠高相关度停滑。</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>超细分人群点名</li><li>认证/可配高度数 checklist</li><li>运动物件建立场景</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>没有价格解释，主打专业能力与适用范围，属于教育前的筛选型素材。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            <div class="detail-card detail-wide"><h4>关键帧证据</h4><p>contact sheet 几乎不变，说明这条就是用静态场景 + 高频标题重复去筛选高相关人群，而不是靠口播说服。</p><div class="keyframe-strip"><img src="assets/1221450619550009/contact_sheet.jpg" alt="keyframe contact sheet" /></div><ul class="mini-list"><li>棒球手和棒球直接建立运动语境</li><li>三条黄底 bullet 在无声环境里可读性很高</li></ul></div>
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>视觉 Hook</td><td>运动场景物件 + 大标题点名高强度处方人群</td><td>No spoken audio</td><td>无声情况下先靠画面和标题抓住停留。</td></tr><tr><td>3-6s</td><td>视觉说明</td><td>产品图进入，同步出现专业 bullet</td><td>No spoken audio</td><td>用画面或屏幕字解释产品定位与利益。</td></tr><tr><td>6-9s</td><td>视觉证明</td><td>重复同一主视觉，强化认证与适用场景</td><td>No spoken audio</td><td>用持续同屏信息强化专业度或适用人群。</td></tr><tr><td>9-12s</td><td>视觉收口</td><td>维持标题和产品锁定，让高相关用户记住产品类型</td><td>No spoken audio</td><td>在短时长内重复品牌或主张，完成记忆。</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p>无口播、低运动量、同一主体循环，但文案层级清晰，适合 extremely targeted delivery。</p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>只对高度数棒球人群有强停滑，泛流量会快速流失；但一旦对上需求，点击意图会很明确。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>为 Powster 单独做一条“高度数也能上大镜面运动镜”的超细分版本。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>不要把这种极窄人群卡片拿去跑大盘冷启动。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <div class="brief-block"><div class="brief-section"><h5>拍摄目标</h5><p>补一条极窄人群筛选卡，用来测试高相关细分受众。</p></div><div class="brief-section"><h5>脚本要求</h5><ul class="mini-list"><li>无口播也可，但主标题必须 1 秒内看懂</li><li>三条 bullet 只能写最硬的资格证明</li><li>场景物件必须与运动强绑定</li><li>结尾保留品牌或产品图锁定</li></ul></div><div class="brief-section"><h5>分镜要求</h5><ul class="mini-list"><li>镜头 1：运动物件背景 + 大标题</li><li>镜头 2：产品图或佩戴图进入画面</li><li>镜头 3：三条认证/能力点逐条出现</li><li>镜头 4：品牌锁定或 CTA</li></ul></div><div class="brief-section"><h5>素材要求</h5><ul class="mini-list"><li>一张干净运动场景底图</li><li>产品 PNG 或实物摆拍</li><li>适配手机竖屏的大标题排版</li></ul></div><div class="brief-section"><h5>剪辑要求</h5><ul class="mini-list"><li>时长 8-12 秒</li><li>无声观看也能成立</li><li>文字对比强、字号大</li><li>四周安全区足够</li></ul></div></div>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“高度数也能上 shield”对比“近视也能戴运动镜”。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const cards = Array.from(document.querySelectorAll('.video-card'));
+    const panels = Array.from(document.querySelectorAll('.detail-workspace'));
+    const filterChips = Array.from(document.querySelectorAll('.filter-chip'));
+
+    function activatePanel(targetId) {
+      cards.forEach(card => card.classList.toggle('is-active', card.dataset.target === targetId));
+      panels.forEach(panel => panel.classList.toggle('is-active', panel.id === targetId));
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => activatePanel(card.dataset.target));
+    });
+
+    panels.forEach(panel => {
+      const tabs = Array.from(panel.querySelectorAll('.tab'));
+      const tabPanels = Array.from(panel.querySelectorAll('.tab-panel'));
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(x => x.classList.toggle('is-active', x === tab));
+          tabPanels.forEach(tp => tp.classList.toggle('is-active', tp.dataset.tabPanel === tab.dataset.tab));
+        });
+      });
+    });
+
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => c.classList.toggle('is-active', c === chip));
+        const value = chip.dataset.filter;
+        cards.forEach(card => {
+          const visible = value === 'all' || card.dataset.priority === value || card.dataset.fit === value;
+          card.style.display = visible ? 'grid' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
